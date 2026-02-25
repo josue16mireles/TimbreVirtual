@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|c:\\users\\mcs-it24\\source\\repos\\timbrevirtual\\timbrevirtual\\services\\asistenteserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|solutionrelative:timbrevirtual\\services\\asistenteserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\timbrevirtual\\frmasistente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|solutionrelative:timbrevirtual\\frmasistente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\timbrevirtual\\frmasistente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|solutionrelative:timbrevirtual\\frmasistente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\timbrevirtual\\models\\networkconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|solutionrelative:timbrevirtual\\models\\networkconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\timbrevirtual\\models\\confighelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|solutionrelative:timbrevirtual\\models\\confighelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\timbrevirtual\\frmconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|solutionrelative:timbrevirtual\\frmconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\timbrevirtual\\models\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|solutionrelative:timbrevirtual\\models\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\timbrevirtual\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C15D506E-6DC2-4FDD-8206-DAD839E1D074}|TimbreVirtual\\TimbreVirtual.csproj|solutionrelative:timbrevirtual\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmAsistente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\FrmAsistente.cs",
+              "RelativeDocumentMoniker": "TimbreVirtual\\FrmAsistente.cs",
+              "ToolTip": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\FrmAsistente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TimbreVirtual\\FrmAsistente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:50:49.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AsistenteServer.cs",
+              "DocumentMoniker": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\Services\\AsistenteServer.cs",
+              "RelativeDocumentMoniker": "TimbreVirtual\\Services\\AsistenteServer.cs",
+              "ToolTip": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\Services\\AsistenteServer.cs",
+              "RelativeToolTip": "TimbreVirtual\\Services\\AsistenteServer.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:44:43.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NetworkConfig.cs",
+              "DocumentMoniker": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\Models\\NetworkConfig.cs",
+              "RelativeDocumentMoniker": "TimbreVirtual\\Models\\NetworkConfig.cs",
+              "ToolTip": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\Models\\NetworkConfig.cs",
+              "RelativeToolTip": "TimbreVirtual\\Models\\NetworkConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:44:38.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConfigHelper.cs",
+              "DocumentMoniker": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\Models\\ConfigHelper.cs",
+              "RelativeDocumentMoniker": "TimbreVirtual\\Models\\ConfigHelper.cs",
+              "ToolTip": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\Models\\ConfigHelper.cs",
+              "RelativeToolTip": "TimbreVirtual\\Models\\ConfigHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T15:44:26.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppConfig.cs",
+              "DocumentMoniker": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\Models\\AppConfig.cs",
+              "RelativeDocumentMoniker": "TimbreVirtual\\Models\\AppConfig.cs",
+              "ToolTip": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\Models\\AppConfig.cs",
+              "RelativeToolTip": "TimbreVirtual\\Models\\AppConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T22:09:48.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmAsistente.cs",
+              "DocumentMoniker": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\FrmAsistente.cs",
+              "RelativeDocumentMoniker": "TimbreVirtual\\FrmAsistente.cs",
+              "ToolTip": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\FrmAsistente.cs",
+              "RelativeToolTip": "TimbreVirtual\\FrmAsistente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T20:58:09.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmConfig.cs",
+              "DocumentMoniker": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\FrmConfig.cs",
+              "RelativeDocumentMoniker": "TimbreVirtual\\FrmConfig.cs",
+              "ToolTip": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\FrmConfig.cs",
+              "RelativeToolTip": "TimbreVirtual\\FrmConfig.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T20:33:15.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "app.manifest",
+              "DocumentMoniker": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\app.manifest",
+              "RelativeDocumentMoniker": "TimbreVirtual\\app.manifest",
+              "ToolTip": "C:\\Users\\MCS-IT24\\source\\repos\\TimbreVirtual\\TimbreVirtual\\app.manifest",
+              "RelativeToolTip": "TimbreVirtual\\app.manifest",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
+              "WhenOpened": "2025-12-17T20:59:26.34Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimbreVirtual", "TimbreVirtual\TimbreVirtual.csproj", "{C15D506E-6DC2-4FDD-8206-DAD839E1D074}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C15D506E-6DC2-4FDD-8206-DAD839E1D074}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C15D506E-6DC2-4FDD-8206-DAD839E1D074}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C15D506E-6DC2-4FDD-8206-DAD839E1D074}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C15D506E-6DC2-4FDD-8206-DAD839E1D074}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C04A718E-BFDC-4781-B9EA-A24BF1E8B76F}
+	EndGlobalSection
+EndGlobal
